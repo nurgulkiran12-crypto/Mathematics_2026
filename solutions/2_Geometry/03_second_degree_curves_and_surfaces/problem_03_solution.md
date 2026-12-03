@@ -83,4 +83,5 @@ The ellipse is more stretched along the x-axis (horizontal axis), reaching 5 uni
 This is directly visible in the denominators of the equation: the larger denominator (25) sits under x^2, while the smaller denominator (9) sits under y^2. Because 25 is greater than 9, x reaches a larger maximum distance from the origin than y.
 
 
-<img width="1408" height="768" alt="image" src="https://github.com/user-attachments/assets/08c622e9-3ae4-4756-a15d-c6483ae6c98e" />
+<img width="1320" height="866" alt="image" src="https://github.com/user-attachments/assets/a0fc2358-eae7-451e-8dc7-9fa6044aa01d" />
+
