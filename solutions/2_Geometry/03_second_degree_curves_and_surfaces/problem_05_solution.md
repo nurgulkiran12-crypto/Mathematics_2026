@@ -104,5 +104,5 @@ $$
 
 When the point on the curve moves far from the center, x becomes very large, so the fraction 16 / x^2 shrinks toward 0. As a result, the square-root factor approaches 1, and the curve's height y becomes nearly indistinguishable from the straight lines y = (3/4)x and y = -(3/4)x. Geometrically, the constant term 1 in the hyperbola equation becomes negligible compared to the huge quadratic terms x^2 / 16 and y^2 / 9.
 
+<img width="1320" height="920" alt="image" src="https://github.com/user-attachments/assets/df797306-b408-48fa-b50f-c9a5aa25378e" />
 
-<img width="1408" height="768" alt="image" src="https://github.com/user-attachments/assets/58457bcd-fca1-4d2a-ba34-5e936a61195d" />
