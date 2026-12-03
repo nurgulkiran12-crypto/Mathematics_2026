@@ -108,6 +108,9 @@ $$
 
 * **Sketch Description:** Draw a horizontal oval in the fourth quadrant centered at (1, -2). It extends horizontally from x = -2 to x = 4 (total width 6) and vertically from y = -4 to y = 0 (total height 4), touching the x-axis tangentially at the top co-vertex (1, 0).
 
+* <img width="1320" height="949" alt="image" src="https://github.com/user-attachments/assets/c50020d1-7e03-4791-a6e5-75c67fcea97c" />
+
+
 ---
 
 ### Part B: Second Equation — Cross-Section Analysis Before Naming
@@ -165,4 +168,5 @@ $$
 * **Sketch Description:** Draw an **hourglass-shaped double cone** pinched to a sharp point at the origin (0, 0, 0) and opening symmetrically both upward (z greater than 0) and downward (z less than 0). Instead of circular cross-sections, draw oval horizontal cross-sections that are narrow from left to right (x-axis) and twice as wide from front to back (y-axis). For instance, at heights z = 2 and z = -2, the horizontal slice is an ellipse with x-semiaxis 1 (reaching x = 1 and -1) and y-semiaxis 2 (reaching y = 2 and -2).
 
 
-* <img width="2816" height="1536" alt="image" src="https://github.com/user-attachments/assets/41dac8a8-b307-4b83-bbd1-539be6345d04" />
+<img width="1320" height="951" alt="image" src="https://github.com/user-attachments/assets/c6547f6d-69fa-48d9-b3ea-c95688af0a54" />
+
