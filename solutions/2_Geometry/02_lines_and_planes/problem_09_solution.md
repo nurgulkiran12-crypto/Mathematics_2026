@@ -2,47 +2,95 @@
 
 Exercise 9. Distances
 Compute:
-1. the distance from $P = (2, 3)$ to the line $3x + 4y - 10 = 0$,
-2. the distance from $Q = (2, -1, 3)$ to the plane $2x - 2y + z - 4 = 0$.
+1. the distance from P = (2, 3) to the line 3x + 4y - 10 = 0,
+2. the distance from Q = (2, -1, 3) to the plane 2x - 2y + z - 4 = 0.
 
 Compare the two formulas and explain their common connection with the normal direction.
 
 ## Solution
 
-### 1. Distance from $P = (2, 3)$ to the Line $3x + 4y - 10 = 0$
+### 1. Distance from P = (2, 3) to the Line 3x + 4y - 10 = 0
 
-**Mechanism Used:** 2D point-to-line perpendicular distance formula derived by projecting the displacement vector from any base point on the line onto the unit normal vector $\hat{\mathbf{n}} = \frac{\mathbf{n}}{\Vert{}\mathbf{n}\Vert{}}$:
+Use the canonical point-to-line distance formula in 2D for a point P = (x_0, y_0) and a line Ax + By + C = 0:
 
-$$d(P, L) = \frac{\vert{}ax_0 + by_0 + c\vert{}}{\sqrt{a^2 + b^2}}$$
+$$
+d(P, L) = \frac{|Ax_0 + By_0 + C|}{\sqrt{A^2 + B^2}}
+$$
 
-Identify the normal vector $\mathbf{n} = (a, b) = (3, 4)$, constant $c = -10$, and point coordinates $(x_0, y_0) = (2, 3)$:
+Identify the coefficients from 3x + 4y - 10 = 0 and the coordinates from P = (2, 3):
 
-* **Numerator (signed residual):**
+* A = 3, B = 4, C = -10
+* x_0 = 2, y_0 = 3
 
-$$\vert{}3(2) + 4(3) - 10\vert{} = \vert{}6 + 12 - 10\vert{} = \vert{}8\vert{} = 8$$
+Substitute these values into the formula and simplify step by step:
 
-* **Denominator (norm of the 2D normal vector):**
+$$
+d(P, L) = \frac{|3(2) + 4(3) - 10|}{\sqrt{3^2 + 4^2}}
+$$
 
-$$\Vert{}\mathbf{n}\Vert{} = \sqrt{3^2 + 4^2} = \sqrt{9 + 16} = \sqrt{25} = 5$$
+$$
+d(P, L) = \frac{|6 + 12 - 10|}{\sqrt{9 + 16}} = \frac{|8|}{\sqrt{25}} = \frac{8}{5} = 1.6
+$$
 
-Divide the numerator by the norm:
+### 2. Distance from Q = (2, -1, 3) to the Plane 2x - 2y + z - 4 = 0
 
-$$d(P, L) = \frac{8}{5} = 1.6$$
+Use the canonical point-to-plane distance formula in 3D for a point Q = (x_0, y_0, z_0) and a plane Ax + By + Cz + D = 0:
 
-**Verification Check (Using Orthogonal Projection):**
+$$
+d(Q, \Pi) = \frac{|Ax_0 + By_0 + Cz_0 + D|}{\sqrt{A^2 + B^2 + C^2}}
+$$
 
-Pick a known point on the line $3x + 4y - 10 = 0$, such as $P_0 = (2, 1)$ (since $3(2) + 4(1) - 10 = 0$). Construct $\overrightarrow{P_0 P} = P - P_0 = (0, 2)$ and project its length onto $\mathbf{n} = (3, 4)$:
+Identify the coefficients from 2x - 2y + z - 4 = 0 and the coordinates from Q = (2, -1, 3):
 
-$$d(P, L) = \frac{\vert{}\overrightarrow{P_0 P} \cdot \mathbf{n}\vert{}}{\Vert{}\mathbf{n}\Vert{}} = \frac{\vert{}(0)(3) + (2)(4)\vert{}}{5} = \frac{8}{5} = 1.6$$
+* A = 2, B = -2, C = 1, D = -4
+* x_0 = 2, y_0 = -1, z_0 = 3
 
-### 2. Distance from $Q = (2, -1, 3)$ to the Plane $2x - 2y + z - 4 = 0$
+Substitute these values into the formula and complete the arithmetic:
 
-**Mechanism Used:** 3D point-to-plane perpendicular distance formula derived by projecting the displacement vector from any base point on the plane onto the 3D unit normal vector $\hat{\mathbf{n}} = \frac{\mathbf{n}}{\Vert{}\mathbf{n}\Vert{}}$:
+$$
+d(Q, \Pi) = \frac{|2(2) - 2(-1) + 1(3) - 4|}{\sqrt{2^2 + (-2)^2 + 1^2}}
+$$
 
-$$d(Q, \Pi) = \frac{\vert{}ax_0 + by_0 + cz_0 + d\vert{}}{\sqrt{a^2 + b^2 + c^2}}$$
+$$
+d(Q, \Pi) = \frac{|4 + 2 + 3 - 4|}{\sqrt{4 + 4 + 1}} = \frac{|5|}{\sqrt{9}} = \frac{5}{3}
+$$
 
-Identify the normal vector $\mathbf{n} = (a, b, c) = (2, -2, 1)$, constant $d = -4$, and point coordinates $(x_0, y_0, z_0) = (2, -1, 3)$:
+### 3. Formula Comparison and Common Connection with the Normal Direction
 
-*
+#### Structural Comparison of the Two Formulas
 
-<img width="1408" height="768" alt="image" src="https://github.com/user-attachments/assets/0fac51ed-3be9-4d5f-b448-df2ef927fb99" />
+* **2D Line Formula:**
+
+$$
+d(P, L) = \frac{|Ax_0 + By_0 + C|}{\sqrt{A^2 + B^2}}
+$$
+
+* **3D Plane Formula:**
+
+$$
+d(Q, \Pi) = \frac{|Ax_0 + By_0 + Cz_0 + D|}{\sqrt{A^2 + B^2 + C^2}}
+$$
+
+Both formulas share the exact same algebraic structure:
+
+1. **Numerator:** The absolute value of the linear equation evaluated at the given point's coordinates.
+2. **Denominator:** The Euclidean norm (length) of the coefficient vector from the linear terms.
+
+#### Common Connection with Orthogonal Projection onto the Normal Vector
+
+In both 2D and 3D, the coefficients of the linear variables form the **normal vector** perpendicular to the geometric object:
+
+* For the 2D line 3x + 4y - 10 = 0, the normal vector is **n = (3, 4)** with length sqrt(3^2 + 4^2) = 5.
+* For the 3D plane 2x - 2y + z - 4 = 0, the normal vector is **n = (2, -2, 1)** with length sqrt(2^2 + (-2)^2 + 1^2) = 3.
+
+Geometrically, the shortest distance from an external point P_0 to a line or a plane is always measured **perpendicularly along the normal direction**:
+
+* Pick any reference point P_1 lying on the line (so n dot P_1 + C = 0) or on the plane (so n dot P_1 + D = 0).
+* Form the displacement vector **v = P_0 - P_1** connecting the point on the surface to the external point.
+* Project **v** orthogonally onto the unit normal vector **u = n / ||n||** using the dot product:
+
+$$
+d = |\mathbf{v} \cdot \mathbf{u}| = \frac{|(\mathbf{P}_0 - \mathbf{P}_1) \cdot \mathbf{n}|}{\|\mathbf{n}\|} = \frac{|\mathbf{n} \cdot \mathbf{P}_0 - \mathbf{n} \cdot \mathbf{P}_1|}{\|\mathbf{n}\|}
+$$
+
+* Substituting -n dot P_1 = C (in 2D) or -n dot P_1 = D (in 3D) directly produces both distance formulas. Therefore, in every dimension, the point-to-hyperplane distance formula computes the exact **length of the orthogonal projection of the displacement vector onto the normal vector**.
