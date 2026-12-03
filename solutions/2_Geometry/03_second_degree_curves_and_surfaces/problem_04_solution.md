@@ -82,4 +82,5 @@ Draw a smooth U-shaped curve opening to the right in the xy-plane:
 Geometrically, the segment joining (3, 6) and (3, -6) passes straight through the focus (3, 0) perpendicular to the axis of symmetry (this chord is called the latus rectum and has total length 12). Every point on the curve sits at equal distance from the focus (3, 0) and the vertical directrix line x = -3.
 
 
-<img width="327" height="305" alt="image" src="https://github.com/user-attachments/assets/0a51ba4d-7425-428d-8210-7b906db50ecc" />
+<img width="1320" height="949" alt="image" src="https://github.com/user-attachments/assets/35b08300-08f8-45da-a5a9-f8ca47633f73" />
+
