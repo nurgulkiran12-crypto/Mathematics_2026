@@ -1,33 +1,48 @@
-To evaluate the limit 
+## Question
+
+Exercise 1. Dominant Terms in a Sequence
+Compute
 
 $$
-\lim_{n\to\infty}\frac{4n^2-3n+1}{2n^2+5n-7},
+\lim_{n \to \infty} \frac{4n^2 - 3n + 1}{2n^2 + 5n - 7}.
 $$
 
-we can factor out the highest power of $n$ in the denominator ($n^2$) from both the numerator and the denominator:
+Explain why the highest-degree terms determine the result.
 
-$$\lim_{n\to\infty}\frac{4n^2-3n+1}{2n^2+5n-7} = \lim_{n\to\infty}\frac{n^2\left(4 - \frac{3}{n} + \frac{1}{n^2}\right)}{n^2\left(2 + \frac{5}{n} - \frac{7}{n^2}\right)}$$
+## Solution
 
-Canceling $n^2$ from the top and bottom gives:
+### 1. Calculation of the Limit
 
-$$= \lim_{n\to\infty}\frac{4 - \frac{3}{n} + \frac{1}{n^2}}{2 + \frac{5}{n} - \frac{7}{n^2}}$$
+Factor out the highest-degree power of n (which is n^2) from both the numerator and the denominator:
 
-As $n$ approaches infinity ($n \to \infty$), all terms with $n$ in the denominator approach zero:
-* $\frac{3}{n} \to 0$
-* $\frac{1}{n^2} \to 0$
-* $\frac{5}{n} \to 0$
-* $\frac{7}{n^2} \to 0$
+$$
+\lim_{n \to \infty} \frac{4n^2 - 3n + 1}{2n^2 + 5n - 7} = \lim_{n \to \infty} \frac{n^2 \left(4 - \frac{3}{n} + \frac{1}{n^2}\right)}{n^2 \left(2 + \frac{5}{n} - \frac{7}{n^2}\right)}
+$$
 
-Substituting these limits in leaves us with:
+For all n greater than 0, cancel the common factor n^2:
 
-$$= \frac{4 - 0 + 0}{2 + 0 - 0} = \frac{4}{2} = 2$$
+$$
+= \lim_{n \to \infty} \frac{4 - \frac{3}{n} + \frac{1}{n^2}}{2 + \frac{5}{n} - \frac{7}{n^2}}
+$$
 
-## Why the Highest-Degree Terms Determine the Result
+As n approaches infinity, every term with a positive power of n in the denominator vanishes:
 
-For very large values of $n$, the terms with the highest power of $n$ ($n^2$ in this case) grow much faster than the lower-degree terms ($n$ and constants). 
+$$
+\lim_{n \to \infty} \frac{3}{n} = 0, \quad \lim_{n \to \infty} \frac{1}{n^2} = 0, \quad \lim_{n \to \infty} \frac{5}{n} = 0, \quad \lim_{n \to \infty} \frac{7}{n^2} = 0
+$$
 
-As $n$ becomes extremely large, the lower-degree terms become infinitesimally small compared to $n^2$ and have a negligible effect on the overall ratio. In essence, as $n \to \infty$, the expression behaves virtually identically to just the ratio of its leading terms:
+Apply the quotient and sum laws for limits:
 
-$$\lim_{n\to\infty}\frac{4n^2-3n+1}{2n^2+5n-7} \approx \lim_{n\to\infty}\frac{4n^2}{2n^2} = \frac{4}{2} = 2$$
+$$
+= \frac{4 - 0 + 0}{2 + 0 - 0} = \frac{4}{2} = 2
+$$
 
-This rule applies generally to rational functions as $n \to \infty$: if the degrees of the numerator and denominator polynomials are equal, the limit is simply the ratio of their leading coefficients.
+### 2. Why the Highest-Degree Terms Determine the Result
+
+* **Asymptotic Dominance of Leading Powers:** As n grows arbitrarily large, n^2 grows asymptotically much faster than the lower-degree linear term n and the constant term 1.
+* **Negligible Relative Contribution:** Dividing every term by n^2 measures each term's size relative to the leading quadratic growth rate. The lower-degree ratios (-3/n, 1/n^2, 5/n, and -7/n^2) shrink toward 0 as n grows without bound, meaning their relative contribution becomes negligible compared to 4n^2 and 2n^2.
+* **Ratio of Leading Coefficients:** Because the numerator and denominator share the same highest degree (degree 2), the n^2 factors cancel completely, leaving only the ratio of their leading coefficients:
+
+$$
+\frac{4n^2}{2n^2} = \frac{4}{2} = 2
+$$
