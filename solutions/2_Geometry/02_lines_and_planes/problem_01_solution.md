@@ -5,92 +5,83 @@ Find the equation of the line through $A = (1, 2)$ and $B = (4, -1)$ in parametr
 
 ## Solution
 
-### 1. Identifying a Direction Vector $\mathbf{d}$
+### 1. Direction Vector
 
-**Mechanism Used:** Displacement vector construction (head-minus-tail rule, $\mathbf{d} = \overrightarrow{AB} = B - A$) to determine the straight-line direction connecting $A = (1, 2)$ to $B = (4, -1)$:
+**Mechanism Used:** Displacement vector from point $A = (1, 2)$ to point $B = (4, -1)$ using $\mathbf{d} = B - A$:
 
 $$
-\mathbf{d} = \overrightarrow{AB} = (4 - 1, \ -1 - 2) = (3, -3)
+\mathbf{d} = (4 - 1, -1 - 2) = (3, -3)
 $$
 
-*(Note: Any non-zero scalar multiple of $(3, -3)$, such as $\mathbf{d}_{\mathrm{unit-step}} = (1, -1)$, points along the exact same line and is also a valid direction vector.)*
+Any non-zero scalar multiple of $(3, -3)$, such as $(1, -1)$, also gives the direction of the same line.
 
-### 2. Writing the Parametric Form of the Line
+### 2. Parametric Form
 
-**Mechanism Used:** Vector-parametric line equation $\mathbf{r}(t) = P_0 + t\mathbf{d}$, anchoring the line at starting point $P_0 = A = (1, 2)$ and scaling the direction vector $\mathbf{d} = (3, -3)$ by a real parameter $t \in \mathbb{R}$:
+**Mechanism Used:** Parametric line equation $\mathbf{r}(t) = A + t\mathbf{d}$ with starting point $A = (1, 2)$, direction vector $\mathbf{d} = (3, -3)$, and parameter $t \in \mathbb{R}$:
 
 $$
 (x, y) = (1, 2) + t(3, -3)
 $$
 
-Separating into individual coordinate equations gives the **parametric form**:
+Writing each coordinate separately gives the parametric equations:
 
 $$
 \begin{cases}
 x = 1 + 3t \\
 y = 2 - 3t
 \end{cases}
-\quad (t \in \mathbb{R})
 $$
 
-### 3. Identifying a Normal Vector $\mathbf{n}$ and Writing the General Form
+### 3. Normal Vector and General Form
 
-**Mechanism Used:** 2D perpendicular rotation rule—for any direction vector $\mathbf{d} = (d_1, d_2)$, rotating by $90^\circ$ produces a normal vector $\mathbf{n} = (-d_2, d_1)$ or $\mathbf{n} = (d_2, -d_1)$ satisfying $\mathbf{n} \cdot \mathbf{d} = 0$.
+**Mechanism Used:** A normal vector $\mathbf{n}$ is perpendicular to the direction vector $\mathbf{d}$, so $\mathbf{n} \cdot \mathbf{d} = 0$.
 
-Using $\mathbf{d} = (3, -3)$:
+For $\mathbf{d} = (3, -3)$, one normal vector is:
 
 $$
-\mathbf{n} = (3, 3)
+\mathbf{n} = (1, 1)
 $$
 
-*(Dividing by $3$ gives the simplified normal vector $\mathbf{n} = (1, 1)$.)*
-
-**Orthogonality Check ($\mathbf{n} \cdot \mathbf{d} = 0$):**
+Check that $\mathbf{n}$ and $\mathbf{d}$ are perpendicular:
 
 $$
 \mathbf{n} \cdot \mathbf{d} = (1)(3) + (1)(-3) = 3 - 3 = 0
 $$
 
-**General (Cartesian) Form:** A point $P = (x, y)$ lies on the line through $A = (1, 2)$ if and only if $\overrightarrow{AP} \perp \mathbf{n}$, i.e., $\mathbf{n} \cdot (P - A) = 0$:
+**General Form:** A point $(x, y)$ lies on the line through $A = (1, 2)$ when $(x - 1, y - 2) \cdot \mathbf{n} = 0$:
 
 $$
 1(x - 1) + 1(y - 2) = 0
 $$
 
 $$
-x - 1 + y - 2 = 0
-$$
-
-$$
 x + y - 3 = 0
 $$
 
-*(Equivalently, using $\mathbf{n} = (3, 3)$ yields $3x + 3y - 9 = 0$, which divides by $3$ to the exact same canonical general equation $x + y - 3 = 0$.)*
+### 4. Checking Both Points
 
-### 4. Verification Check: Both Points Satisfy Both Forms
+Check $x + y - 3 = 0$ for both points:
 
-**Check 1 — General Equation ($x + y - 3 = 0$):**
-
-* **For $A = (1, 2)$:**
+* For $A = (1, 2)$:
 
 $$
-1 + 2 - 3 = 0 \quad (\text{True})
+1 + 2 - 3 = 0
 $$
 
-* **For $B = (4, -1)$:**
+* For $B = (4, -1)$:
 
 $$
-4 + (-1) - 3 = 0 \quad (\text{True})
+4 + (-1) - 3 = 0
 $$
 
-**Check 2 — Parametric Equations ($x = 1 + 3t, \ y = 2 - 3t$):**
+Check the parametric equations:
 
-* **At $t = 0$:** $(x, y) = (1 + 3(0), \ 2 - 3(0)) = (1, 2) = A$.
-* **At $t = 1$:** $(x, y) = (1 + 3(1), \ 2 - 3(1)) = (4, -1) = B$.
+* At $t = 0$: $(x, y) = (1, 2) = A$.
+* At $t = 1$: $(x, y) = (4, -1) = B$.
 
 ### 5. Geometric Interpretation
 
-* **Parametric Form as Motion:** Geometrically, the parametric form describes a particle starting at $A = (1, 2)$ at time $t = 0$ and moving with constant velocity $\mathbf{d} = (3, -3)$ (moving $3$ units right and $3$ units down per unit of $t$, i.e., along a $-45^\circ$ diagonal), passing directly through $B = (4, -1)$ at $t = 1$.
-* **General Form as Orthogonality Constraint:** The general equation $x + y - 3 = 0$ defines the exact same line as the set of all points $(x, y)$ whose position vector has a constant projection onto the perpendicular normal direction $\mathbf{n} = (1, 1)$.
+* **Parametric form:** Represents moving along the line starting at $A = (1, 2)$ in steps of $(3, -3)$ as $t$ changes, reaching $B = (4, -1)$ at $t = 1$.
+* **General form:** Describes all points $(x, y)$ whose displacement from $A$ has zero projection onto the normal vector $\mathbf{n} = (1, 1)$.
 
 * <img width="1408" height="768" alt="image" src="https://github.com/user-attachments/assets/4bb87d4d-a799-404a-93d4-74ab20dce844" />
