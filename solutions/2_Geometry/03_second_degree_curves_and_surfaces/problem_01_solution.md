@@ -89,5 +89,5 @@ $$y = \pm \frac{b}{a}x = \pm \frac{2}{3}x$$
 
 *(Attach the four labeled task-specific sketches for each equation directly below this section.)*
 
-<img width="1408" height="768" alt="image" src="https://github.com/user-attachments/assets/4eec5c1e-feff-4b2d-bf77-50da37d07478" />
+<img width="1320" height="1020" alt="image" src="https://github.com/user-attachments/assets/a587ba42-27fc-408e-a83f-428d1ae1dc29" />
 
