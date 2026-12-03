@@ -83,4 +83,4 @@ Draw a **3D horse-saddle (or Pringles chip) shape** centered at the saddle point
   * On z = x^2 + y^2: at (1, 0),
  
 
-  * <img width="2816" height="1536" alt="image" src="https://github.com/user-attachments/assets/f627d618-fc46-4aa4-bfd5-e4513b50a973" />
+<img width="1320" height="721" alt="image" src="https://github.com/user-attachments/assets/41850bfe-4210-4d99-937b-2f0dd6dbc040" />
