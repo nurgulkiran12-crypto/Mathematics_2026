@@ -41,4 +41,9 @@ $$\lim_{n \to \infty} \frac{4n^2 - 3n + 1}{2n^2 + 5n - 7} = \frac{4}{2} = 2$$
 
 #### What Changes When Moving from n to a Real Variable x
 
-1. **Domain (Discrete vs. Continuous):** The index n takes only discrete positive integer values (n = 1, 2, 3, ...), whereas x ranges continuously over all sufficiently
+1. **Domain (Discrete vs. Continuous):** The index n takes only discrete positive integer values (n = 1, 2, 3, ...), whereas x ranges continuously over all sufficiently large real numbers (every real number x strictly greater than some bound M).
+2. **Formal Definition of the Limit:**
+   * For a sequence a_n, we require |a_n - L| strictly less than epsilon for all **integers** n greater than or equal to some natural number N.
+   * For a function f(x), we require |f(x) - L| strictly less than epsilon for **all real numbers** x strictly greater than some real threshold M (not just at integer points).
+3. **Behavior Between Integers:** A function f(x) could oscillate between integer inputs—for example, g(x) = sin(pi x) equals 0 at every integer n (so the sequence limit is 0), while the continuous function limit as x approaches infinity does not exist. For rational functions like (3x^2 - x + 1)/(5x^2 + 4x - 2), however, smooth monotonic decay of 1/x and 1/x^2 holds across all real x, so the continuous limit matches the discrete sequence limit.
+4. **Direction of Infinity:** For sequences, n -> infinity always means n -> +infinity (since n is a natural number), whereas for a real variable x, one must distinguish between x -> +infinity and x -> -infinity (though here, because x^2 is even, both limits equal 3/5).
