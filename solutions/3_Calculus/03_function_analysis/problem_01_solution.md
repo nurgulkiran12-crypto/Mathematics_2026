@@ -83,3 +83,6 @@ Inflection point	$(1, 0)$
 Zeros	$(1 - \sqrt{3}, 0)$, $(1, 0)$, $(1 + \sqrt{3}, 0)$
 
 Reading the graph from left to right: it rises from $-\infty$, crosses the x-axis at $x \approx -0.73$, and reaches the local maximum $(0, 2)$. It then decreases (concave down), passes through the inflection point $(1, 0)$ where it turns concave up, and reaches the local minimum $(2, -2)$. Finally, it increases, crosses the x-axis at $x \approx 2.73$, and goes to $+\infty$.
+
+<img width="885" height="684" alt="image" src="https://github.com/user-attachments/assets/96a5abe3-14fa-4820-bebe-1dc762353db7" />
+
