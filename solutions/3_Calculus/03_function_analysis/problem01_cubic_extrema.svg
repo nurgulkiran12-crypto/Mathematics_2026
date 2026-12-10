@@ -13,7 +13,7 @@ Save the following valid SVG file as `problem01_cubic_extrema.svg` in the same f
   <!-- Light Grid Lines -->
   <g stroke="#e5e7eb" stroke-width="1">
     <!-- Vertical grid lines: x = -2..4 -->
-    <line x1="180" y1="55" x2="180" y2="395" />
+    <line x1="180" y1="55" x2="180" y2="395" /> 
     <line x1="255" y1="55" x2="255" y2="395" />
     <line x1="405" y1="55" x2="405" y2="395" />
     <line x1="480" y1="55" x2="480" y2="395" />
