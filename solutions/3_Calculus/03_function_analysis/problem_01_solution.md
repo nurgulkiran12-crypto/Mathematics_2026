@@ -96,4 +96,11 @@ Apply the **First Derivative Test** at each critical point (and verify with the 
     Dashed red segments show horizontal tangents (slope 0) at the two critical points (0, 2) and (2, −2).
   </text>
 </svg>
-![Graph of f(x) = x^3 - 3x^2 + 2](problem01_cubic_extrema.svg)
+### 6. Sketch of the Graph
+
+* **Critical Points:**
+  * **Local Maximum:** $(0, 2)$ with $f'(0) = 0$ (concave down, $f''(0) = -6 < 0$)
+  * **Local Minimum:** $(2, -2)$ with $f'(2) = 0$ (concave up, $f''(2) = +6 > 0$)
+* **Inflection Point:** $(1, 0)$ where concavity changes from concave down to concave up.
+* **x-Intercepts:** $x = 1 - \sqrt{3} \approx -0.73$, $x = 1$, and $x = 1 + \sqrt{3} \approx 2.73$.
+* **Monotonicity:** Increasing on $(-\infty, 0]$ and $[2, +\infty)$; decreasing on $[0, 2]$.
