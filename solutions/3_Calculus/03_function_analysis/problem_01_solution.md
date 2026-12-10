@@ -96,3 +96,4 @@ Apply the **First Derivative Test** at each critical point (and verify with the 
     Dashed red segments show horizontal tangents (slope 0) at the two critical points (0, 2) and (2, −2).
   </text>
 </svg>
+![Graph of f(x) = x^3 - 3x^2 + 2](problem01_cubic_extrema.svg)
